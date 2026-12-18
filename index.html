@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d2825" />
+    <meta
+      name="description"
+      content="See the view. Feel the vibe. Find your seat with SeaTicket."
+    />
+    <link rel="icon" href="data:," />
+    <title>SeaTicket — Your match, your moment</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="SeaTicket home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M5 10.5 18 4l13 6.5v15L18 32 5 25.5v-15Z" stroke="currentColor" stroke-width="2.5" />
+            <path d="m10 20 5-7 4 6 3-4 4 7H10Z" fill="currentColor" />
+          </svg>
+        </span>
+        <span>sea<span class="brand-light">ticket</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#matches">Matches</a>
+        <a class="nav-link" href="#rewards">Rewards</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+      </nav>
+      <div class="header-actions">
+        <a class="points-pill" href="#rewards"><span class="spark">✦</span> 240 pts</a>
+        <button class="avatar-button" type="button" aria-label="Open profile">N</button>
+      </div>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> THE MATCHDAY, MADE YOURS</div>
+          <h1 id="hero-title">Find your<br />kind of <span>crowd.</span></h1>
+          <p>Pick a seat by the view, the vibe, or the people you bring. Matchday starts before kickoff.</p>
+          <a class="button button-lime" href="#matches">
+            Explore matches
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-5-5 5 5-5 5" /></svg>
+          </a>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true"><span>G</span><span>M</span><span>A</span><span>+</span></div>
+            <span>Good seats. Great company. <strong>Every match.</strong></span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a stadium at matchday">
+          <div class="hero-sun"></div>
+          <div class="hero-stadium">
+            <div class="stadium-roof"></div>
+            <div class="stadium-crowd crowd-one"></div>
+            <div class="stadium-crowd crowd-two"></div>
+            <div class="hero-pitch">
+              <span class="pitch-halfway"></span><span class="pitch-circle"></span>
+              <span class="pitch-goal goal-left"></span><span class="pitch-goal goal-right"></span>
+              <span class="pitch-player player-one"></span><span class="pitch-player player-two"></span>
+              <span class="pitch-player player-three"></span><span class="pitch-player player-four"></span>
+              <span class="pitch-ball"></span>
+            </div>
+            <div class="stadium-rim"></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">↗</span><span><strong>That view.</strong><small>Before you book.</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-icon note-lime">✦</span><span><strong>+40 points</strong><small>Waiting after the final whistle</small></span></div>
+          <span class="art-caption">DINAMO ARENA · TBILISI</span>
+        </div>
+        <div class="hero-scroll"><span></span> SCROLL TO YOUR SEAT</div>
+      </section>
+
+      <section class="matches-section section-wrap" id="matches" aria-labelledby="matches-title">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow eyebrow-dark">UP NEXT IN TBILISI</div>
+            <h2 id="matches-title">Make a day of it.</h2>
+          </div>
+          <a class="text-link" href="#seat-finder">See all matches <span aria-hidden="true">↗</span></a>
+        </div>
+        <article class="match-card">
+          <div class="match-main">
+            <div class="match-date"><span>APR</span><strong>26</strong><small>SAT · 19:00</small></div>
+            <div class="match-teams">
+              <div class="team team-home"><span class="team-crest crest-blue">D</span><span><strong>Dinamo Tbilisi</strong><small>HOME</small></span></div>
+              <span class="versus">VS</span>
+              <div class="team"><span class="team-crest crest-white">G</span><span><strong>FC Gagra</strong><small>AWAY</small></span></div>
+            </div>
+            <div class="match-venue"><span class="pin-icon">⌖</span><span><strong>Dinamo Arena</strong><small>Tbilisi, Georgia</small></span></div>
+            <div class="match-availability"><span class="availability-dot"></span> 1,248 seats left</div>
+            <a class="button button-dark" href="#seat-finder">Choose seats <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="match-footer">
+            <span class="chip chip-active"><span>◉</span> Active zone</span>
+            <span class="chip chip-social"><span>♡</span> Bring your crew</span>
+            <span class="chip chip-family"><span>⌂</span> Family friendly</span>
+            <span class="bonus-note"><span>✦</span> DOUBLE POINTS MATCH</span>
+          </div>
+        </article>
+        <div class="upcoming-strip">
+          <div class="upcoming-label">MORE MATCHDAYS <span>→</span></div>
+          <button class="mini-match" type="button" data-match="Torpedo Kutaisi vs Dinamo Tbilisi"><span class="mini-date">MAY <b>03</b></span><span class="mini-teams">Torpedo Kutaisi <b>—</b> Dinamo Tbilisi</span><span class="mini-arrow">↗</span></button>
+          <button class="mini-match" type="button" data-match="Dinamo Batumi vs FC Samgurali"><span class="mini-date">MAY <b>11</b></span><span class="mini-teams">Dinamo Batumi <b>—</b> FC Samgurali</span><span class="mini-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="seat-section" id="seat-finder" aria-labelledby="seat-title">
+        <div class="section-wrap">
+          <div class="section-heading seat-heading">
+            <div>
+              <div class="eyebrow eyebrow-dark">YOUR VIEW, YOUR VIBE</div>
+              <h2 id="seat-title">Pick your place.</h2>
+              <p>Every seat has a story. Find one that feels like yours.</p>
+            </div>
+            <div class="view-toggle" role="group" aria-label="Stadium map view">
+              <button class="toggle-button selected" type="button" aria-pressed="true">Map view</button>
+              <button class="toggle-button" type="button" aria-pressed="false">3D preview <span class="soon">SOON</span></button>
+            </div>
+          </div>
+          <div class="seat-toolbar">
+            <div class="vibe-filters" role="group" aria-label="Filter by atmosphere">
+              <button class="filter-chip selected" type="button" data-filter="all" aria-pressed="true"><span class="filter-dot all-dot"></span> All vibes</button>
+              <button class="filter-chip" type="button" data-filter="active" aria-pressed="false"><span class="filter-dot active-dot"></span> Active</button>
+              <button class="filter-chip" type="button" data-filter="social" aria-pressed="false"><span class="filter-dot social-dot"></span> Social</button>
+              <button class="filter-chip" type="button" data-filter="family" aria-pressed="false"><span class="filter-dot family-dot"></span> Family</button>
+              <button class="filter-chip" type="button" data-filter="vip" aria-pressed="false"><span class="filter-dot vip-dot"></span> VIP</button>
+            </div>
+            <div class="map-key"><span><i class="key-dot available"></i> Available</span><span><i class="key-dot selected-key"></i> Selected</span><span><i class="key-dot sold"></i> Almost gone</span></div>
+          </div>
+          <div class="booking-layout">
+            <div class="map-card">
+              <div class="map-card-top"><span><span class="mini-pin">⌖</span> DINAMO ARENA</span><button class="map-help" type="button" aria-label="Map information">i</button></div>
+              <div class="stadium-map" aria-label="Interactive stadium seating map">
+                <div class="map-label label-north">NORTH STAND</div>
+                <button class="sector sector-north" type="button" data-sector="North Stand" data-vibe="family" data-price="25" aria-label="North Stand, Family, 25 GEL">
+                  <span class="seat-dots"></span><span class="sector-name">NORTH STAND</span><span class="sector-meta">Family · from ₾25</span>
+                </button>
+                <button class="sector sector-west" type="button" data-sector="West Stand" data-vibe="vip" data-price="80" aria-label="West Stand, Premium, 80 GEL">
+                  <span class="seat-dots"></span><span class="sector-name">WEST STAND</span><span class="sector-meta">Premium · from ₾80</span>
+                </button>
+                <div class="map-pitch">
+                  <span class="pitch-label">DINAMO ARENA</span>
+                  <div class="field-markings"><span class="field-midline"></span><span class="field-circle"></span><span class="field-box box-left"></span><span class="field-box box-right"></span></div>
+                  <span class="field-caption">THE BEAUTIFUL GAME</span>
+                </div>
+                <button class="sector sector-east" type="button" data-sector="East Stand" data-vibe="social" data-price="35" aria-label="East Stand, Social, 35 GEL">
+                  <span class="seat-dots"></span><span class="sector-name">EAST STAND</span><span class="sector-meta">Social · from ₾35</span>
+                </button>
+                <button class="sector sector-south" type="button" data-sector="South End" data-vibe="active" data-price="20" aria-label="South End, Active, 20 GEL">
+                  <span class="seat-dots"></span><span class="sector-name">SOUTH END</span><span class="sector-meta">Active · from ₾20</span>
+                </button>
+                <div class="map-compass" aria-hidden="true"><span>N</span><b>↑</b></div>
+              </div>
+              <div class="map-card-bottom"><span>◉ &nbsp; Interactive stadium map</span><span>Map not to scale</span></div>
+            </div>
+            <aside class="selection-card" aria-labelledby="selection-title">
+              <div class="selection-topline"><span class="match-tag">GEORGIAN LEAGUE</span><span class="double-tag">✦ 2X POINTS</span></div>
+              <h3 id="selection-title">Your matchday</h3>
+              <div class="selection-fixture"><span class="fixture-crest crest-blue">D</span><span>Dinamo Tbilisi <b>vs</b> FC Gagra</span><span class="fixture-crest crest-white">G</span></div>
+              <div class="selection-divider"></div>
+              <div class="selection-field"><span>YOUR SECTION</span><strong id="selected-sector">Choose a section</strong><small id="selected-vibe">Tap the map to explore seats</small></div>
+              <div class="quantity-row"><div><span class="quantity-label">TICKETS</span><small>Bring your people</small></div><div class="stepper"><button type="button" id="decrease-tickets" aria-label="Remove one ticket">−</button><span id="ticket-count" aria-live="polite">1</span><button type="button" id="increase-tickets" aria-label="Add one ticket">+</button></div></div>
+              <div class="selection-divider"></div>
+              <div class="price-row"><span>Ticket total</span><strong id="ticket-total">—</strong></div>
+              <div class="earn-row"><span>✦ You’ll earn</span><strong id="points-earned">+40 points</strong></div>
+              <button class="button button-dark reserve-button" type="button" id="reserve-button" disabled>Choose a section <span aria-hidden="true">→</span></button>
+              <p class="secure-note"><span>◈</span> Secure checkout · Mobile tickets</p>
+              <button class="invite-link" type="button" id="invite-button">♡ &nbsp; Booking with friends? <u>Invite your crew</u></button>
+            </aside>
+          </div>
+          <div class="vibe-callout"><span class="callout-icon">✦</span><span><strong>The right vibe changes everything.</strong><small>Active for the chants. Social for your crew. Family for the little fans. You do you.</small></span><a href="#how-it-works">Get to know the zones <span>↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="rewards-section section-wrap" id="rewards" aria-labelledby="rewards-title">
+        <div class="rewards-copy">
+          <div class="eyebrow eyebrow-dark">SHOW UP. LEVEL UP.</div>
+          <h2 id="rewards-title">The more you’re<br />here, the more <span>it gives back.</span></h2>
+          <p>Every verified scan turns your matchday into points, perks, and a reason to come back next week.</p>
+          <a class="text-link" href="#how-it-works">How Seat & Vibe works <span>↗</span></a>
+        </div>
+        <div class="loyalty-card">
+          <div class="loyalty-card-top"><span>SEAT & VIBE</span><span class="loyalty-star">✦</span></div>
+          <div class="loyalty-tier">YOUR CURRENT TIER <span>ROOKIE</span></div>
+          <div class="loyalty-progress"><span></span></div>
+          <div class="loyalty-next"><span>240 points</span><span>60 pts to Regular</span></div>
+          <div class="loyalty-divider"></div>
+          <div class="streak-row"><span class="streak-flame">♨</span><span><strong>3-match streak</strong><small>You’re on a roll. Keep it going!</small></span><span class="streak-arrow">↗</span></div>
+          <div class="streak-dots"><span class="done"></span><span class="done"></span><span class="done"></span><span></span><span></span></div>
+        </div>
+        <div class="reward-preview">
+          <div class="reward-preview-heading"><span>REWARDS THAT FEEL LIKE REWARDS</span><a href="#how-it-works">View all ↗</a></div>
+          <div class="reward-list">
+            <div class="reward-item"><span class="reward-icon cafe-icon">☕</span><span><strong>Flat White Cafe</strong><small>Free coffee · 300 pts</small></span><span class="reward-arrow">↗</span></div>
+            <div class="reward-item"><span class="reward-icon ticket-icon">⌑</span><span><strong>Next match ticket</strong><small>Routine match · 500 pts</small></span><span class="reward-arrow">↗</span></div>
+            <div class="reward-item"><span class="reward-icon merch-icon">✦</span><span><strong>Signed club shirt</strong><small>Raffle entry · 150 pts</small></span><span class="reward-arrow">↗</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+        <div class="section-wrap">
+          <div class="how-heading"><div class="eyebrow">YOUR MATCHDAY, REIMAGINED</div><h2 id="how-title">From first look to final whistle.</h2></div>
+          <div class="steps-grid">
+            <article class="step-card"><span class="step-number">01</span><div class="step-illustration step-view">⌖</div><h3>See your seat</h3><p>Explore the stadium and find the view that feels right for you.</p></article>
+            <article class="step-card"><span class="step-number">02</span><div class="step-illustration step-crew">♡</div><h3>Bring your people</h3><p>Pick seats together, share a link, and make it a proper day out.</p></article>
+            <article class="step-card"><span class="step-number">03</span><div class="step-illustration step-scan">▦</div><h3>Scan in. Level up.</h3><p>Show your ticket at the gate. Your points and streak take care of themselves.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">S</span><span>sea<span class="brand-light">ticket</span></span></a>
+      <span>Made for the love of the game. <b>თბილისი, საქართველო</b></span>
+      <div><a href="#how-it-works">About</a><a href="mailto:hello@seaticket.ge">Contact</a><span>© 2026 SeaTicket</span></div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <dialog class="ticket-dialog" id="ticket-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close ticket preview">×</button>
+      <div class="dialog-success">✓</div>
+      <div class="eyebrow eyebrow-dark">YOU’RE IN</div>
+      <h2 id="dialog-title">Matchday looks good on you.</h2>
+      <p class="dialog-subtitle">Your ticket preview is ready. This prototype doesn’t process real payments.</p>
+      <div class="mock-ticket">
+        <div class="mock-ticket-head"><span>SEATICKET</span><span>26 APR · 19:00</span></div>
+        <div class="mock-ticket-match"><span class="team-crest crest-blue">D</span><strong>DINAMO TBILISI<br /><small>VS FC GAGRA</small></strong><span class="team-crest crest-white">G</span></div>
+        <div class="mock-ticket-meta"><span>SECTION<strong id="dialog-section">—</strong></span><span>SEATS<strong id="dialog-seats">1 ticket</strong></span><span>ENTRY<strong>GATE 3</strong></span></div>
+        <div class="fake-qr" aria-label="Decorative QR code preview"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="mock-ticket-code">ST-2604-<span id="ticket-code">DINA</span></div>
+      </div>
+      <button class="button button-dark dialog-done" type="button">That’s the spirit</button>
+    </dialog>
+  </body>
+</html>
