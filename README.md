@@ -36,4 +36,4 @@ If Pages has not been enabled for the repository yet, set **Settings â†’ Pages â
 - Simulated ticket preview and invite-link interaction
 - Responsive layout for desktop and mobile
 
-Payments, real-time seat inventory, live 3D seat views, QR validation, accounts, and club integrations are not connected. Ticket and loyalty data shown here is illustrative.
+Payments, real-time seat inventory, live 3D seat views, QR validation, accounts, and club integrations are not connected. Match schedules, ticket prices, seat counts, and loyalty details shown here are illustrative.

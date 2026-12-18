@@ -9,8 +9,8 @@
   --cream: #f7f8f2;
   --paper: #fff;
   --line: #e4e9e1;
-  --font-display: "Arial", sans-serif;
-  --font-body: "Arial", sans-serif;
+  --font-display: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Avenir Next", "Segoe UI", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -35,7 +35,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #82a928; outline-offs
 .menu-button { display: none; background: none; border: 0; padding: 8px; }
 .menu-button span { display: block; width: 22px; border-top: 2px solid #fff; margin: 5px; }
 
-.hero { background: var(--green-deep); min-height: 500px; display: grid; grid-template-columns: minmax(350px, .9fr) 1.1fr; align-items: center; padding: 38px max(calc((100vw - 1200px) / 2), 5.2vw) 66px; color: #fff; position: relative; overflow: hidden; }
+.hero { background: radial-gradient(ellipse at 77% 48%, #153b31 0, transparent 39%), var(--green-deep); min-height: 520px; display: grid; grid-template-columns: minmax(350px, .9fr) 1.1fr; align-items: center; padding: 38px max(calc((100vw - 1200px) / 2), 5.2vw) 66px; color: #fff; position: relative; overflow: hidden; }
 .hero::before { content: ""; position: absolute; width: 700px; height: 700px; border: 1px solid #173b34; border-radius: 50%; left: -380px; top: -230px; box-shadow: 0 0 0 62px #0b2723, 0 0 0 63px #173b34, 0 0 0 128px #0b2723, 0 0 0 129px #173b34; opacity: .5; }
 .hero-copy { position: relative; z-index: 1; padding-bottom: 5px; }
 .eyebrow { color: #b3c5a1; font-size: 10px; font-weight: 700; letter-spacing: 1.75px; display: flex; align-items: center; gap: 9px; }
@@ -54,24 +54,16 @@ h1, h2, h3, p { margin-top: 0; }
 .avatar-stack { display: flex; padding-left: 3px; }
 .avatar-stack span { width: 22px; height: 22px; border: 2px solid var(--green-deep); border-radius: 50%; background: #d3a68a; color: #263d36; font-size: 8px; font-weight: 700; display: grid; place-items: center; margin-left: -4px; }
 .avatar-stack span:nth-child(2) { background: #9dc2bd; }.avatar-stack span:nth-child(3) { background: #d7c77f; }.avatar-stack span:nth-child(4) { background: var(--lime); }
-.hero-art { min-height: 390px; position: relative; display: grid; place-items: center; margin: -4px -25px 0 5px; }
-.hero-sun { position: absolute; width: 224px; height: 224px; border-radius: 50%; background: #213d30; top: 37px; right: 93px; }
-.hero-stadium { position: relative; width: min(100%, 525px); height: 320px; border-radius: 49% 49% 18% 18% / 46% 46% 14% 14%; background: repeating-radial-gradient(ellipse at 50% 34%, #748574 0 2px, #4a6656 3px 6px, #203e33 7px 10px); transform: perspective(570px) rotateX(7deg); overflow: hidden; border: 8px solid #1d3b31; box-shadow: 0 24px 55px #0005, inset 0 0 0 2px #a0b2a01f; }
-.stadium-roof { position: absolute; left: 3%; right: 3%; top: -10px; height: 106px; border-radius: 50%; border: 14px solid #77917b; border-bottom-color: #3e604e; background: #264636; box-shadow: inset 0 -12px 0 #182f26; }
-.stadium-crowd { position: absolute; left: 7%; right: 7%; height: 83px; background: repeating-linear-gradient(90deg, #c0c66c 0 2px, #788b68 2px 6px, #364f3d 6px 9px); border-radius: 48%; opacity: .8; }
-.crowd-one { top: 54px; }.crowd-two { top: 124px; left: 3%; right: 3%; height: 80px; opacity: .6; }
-.hero-pitch { position: absolute; left: 17%; right: 17%; top: 170px; height: 111px; background: repeating-linear-gradient(90deg, #78ad52 0 48px, #6ea44b 48px 96px); border: 2px solid #e1efc9; border-radius: 3px; transform: perspective(380px) rotateX(18deg); overflow: hidden; }
-.pitch-halfway { position: absolute; height: 100%; border-left: 1px solid #e9f4d2; left: 50%; }
-.pitch-circle { position: absolute; height: 43px; width: 43px; border: 1px solid #e9f4d2; border-radius: 50%; left: calc(50% - 21px); top: 32px; }
-.pitch-goal { position: absolute; width: 17px; height: 39px; top: 35px; border: 1px solid #e9f4d2; }.goal-left { left: 0; border-left: 0; }.goal-right { right: 0; border-right: 0; }
-.pitch-player { position: absolute; height: 6px; width: 6px; background: #f4edcb; border-radius: 50%; box-shadow: 0 0 0 2px #375839; }.player-one { top: 28px; left: 32%; }.player-two { top: 68px; left: 68%; }.player-three { top: 58px; left: 42%; }.player-four { top: 36px; right: 28%; }
-.pitch-ball { position: absolute; width: 4px; height: 4px; border-radius: 50%; background: #fff; left: 58%; top: 48%; }
-.stadium-rim { position: absolute; inset: auto -5% -43px; height: 80px; background: #122a22; border-radius: 50%; border-top: 8px solid #78906f; }
+.hero-art { min-height: 420px; position: relative; display: grid; place-items: center; margin: -4px -30px 0 0; isolation: isolate; }
+.hero-art::before { content: ""; position: absolute; width: 72%; aspect-ratio: 1; border-radius: 50%; background: #b7d36b12; filter: blur(30px); z-index: -1; }
+.stadium-illustration { display: block; width: min(108%, 680px); height: auto; filter: drop-shadow(0 28px 36px #0004); }
 .floating-note { display: flex; align-items: center; gap: 10px; position: absolute; z-index: 1; padding: 12px 14px; border-radius: 8px; color: var(--ink); background: #fff; box-shadow: 0 12px 35px #061b1880; }
-.note-top { right: 10px; top: 50px; }.note-bottom { left: 2px; bottom: 40px; }
+.note-top { right: 1%; top: 42px; }.note-bottom { left: -1%; bottom: 39px; }
 .note-icon { width: 29px; height: 29px; background: #edf4e9; color: #24674a; border-radius: 7px; display: grid; place-items: center; font-size: 17px; }.note-lime { background: #eaf5bd; color: #526a16; }
 .floating-note strong, .floating-note small { display: block; }.floating-note strong { font: 700 11px var(--font-display); }.floating-note small { color: #82908a; font-size: 9px; margin-top: 3px; }
-.art-caption { color: #849b8f; font-size: 8px; letter-spacing: 1.5px; position: absolute; bottom: 7px; right: 22px; }
+.art-caption { color: #a7b9ac; font-size: 8px; letter-spacing: 1.5px; position: absolute; bottom: 4px; right: 7%; display: flex; align-items: center; gap: 8px; }
+.art-caption i { height: 3px; width: 3px; border-radius: 50%; background: #789087; }
+.caption-live { width: 6px; height: 6px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 0 4px #d7f56c19; }
 .hero-scroll { position: absolute; bottom: 18px; left: max(calc((100vw - 1200px) / 2), 5.2vw); color: #789087; font-size: 8px; letter-spacing: 1.35px; display: flex; align-items: center; gap: 10px; }
 .hero-scroll span { display: block; height: 1px; width: 30px; background: var(--lime); }
 
@@ -165,14 +157,14 @@ h1, h2, h3, p { margin-top: 0; }
 
 @media (max-width: 980px) {
   .site-header { padding-left: 4vw; padding-right: 4vw; }.main-nav { margin-left: 20px; gap: 22px; }
-  .hero { padding-left: 5vw; padding-right: 4vw; grid-template-columns: .85fr 1.15fr; }.hero-art { margin-left: -15px; margin-right: -50px; transform: scale(.9); }
+  .hero { padding-left: 5vw; padding-right: 4vw; grid-template-columns: .85fr 1.15fr; }.hero-art { margin-left: -15px; margin-right: -50px; }
   .section-wrap { padding-left: 5vw; padding-right: 5vw; }.match-main { grid-template-columns: 62px 1.2fr 1fr auto; gap: 15px; }.match-availability { display: none; }.match-venue { padding-left: 13px; }.team strong { font-size: 10px; }
   .booking-layout { grid-template-columns: minmax(0, 1fr) 290px; }.stadium-map { margin-left: 10px; margin-right: 10px; padding-left: 16px; padding-right: 16px; }.map-key { gap: 8px; }
 }
 @media (max-width: 700px) {
   .site-header { height: 64px; }.main-nav { display: none; position: absolute; top: 64px; left: 0; right: 0; margin: 0; padding: 18px 5vw; background: #0b2723; flex-direction: column; gap: 18px; }.main-nav.open { display: flex; }.header-actions { margin-left: auto; margin-right: 14px; }.menu-button { display: block; }.points-pill { font-size: 10px; padding: 7px 10px; }.avatar-button { width: 29px; height: 29px; }
-  .hero { display: block; padding: 58px 7vw 51px; min-height: 0; }.hero h1 { font-size: 57px; letter-spacing: -3.4px; }.hero-copy > p { font-size: 12px; max-width: 360px; }.hero-proof { margin-top: 23px; }.hero-art { min-height: 270px; margin: 10px -8vw 0; transform: scale(.86); }.hero-sun { right: 20%; top: 18px; width: 180px; height: 180px; }.hero-stadium { height: 250px; width: 100%; }.hero-pitch { top: 130px; height: 90px; }.crowd-one { top: 44px; }.crowd-two { top: 100px; height: 65px; }.stadium-roof { height: 80px; }.note-top { top: 25px; right: 1%; }.note-bottom { bottom: 18px; left: 0; }.floating-note { padding: 9px 10px; }.floating-note small { font-size: 8px; }.art-caption { bottom: 0; right: 8%; }.hero-scroll { display: none; }
-  .section-wrap { padding-left: 6vw; padding-right: 6vw; }.matches-section { padding-top: 55px; padding-bottom: 49px; }.section-heading h2, .rewards-copy h2 { font-size: 29px; }.section-heading { margin-bottom: 20px; }.text-link { font-size: 9px; }
+  .hero { display: block; padding: 58px 7vw 51px; min-height: 0; }.hero h1 { font-size: 57px; letter-spacing: -3.4px; }.hero-copy > p { font-size: 12px; max-width: 360px; }.hero-proof { margin-top: 23px; }.hero-art { min-height: 270px; margin: 10px -8vw 0; }.stadium-illustration { width: 112%; max-width: none; }.note-top { top: 7px; right: 1%; }.note-bottom { bottom: 12px; left: 0; }.floating-note { padding: 9px 10px; }.floating-note small { font-size: 8px; }.art-caption { bottom: -3px; right: 8%; }.hero-scroll { display: none; }
+  .section-wrap { padding-left: 6vw; padding-right: 6vw; }.matches-section { padding-top: 55px; padding-bottom: 49px; }.section-heading h2, .rewards-copy h2 { font-size: 29px; }.section-heading { margin-bottom: 20px; }.matches-section .section-heading { display: block; }.matches-section .section-heading .text-link { display: inline-flex; margin-top: 11px; padding: 0; }.text-link { font-size: 9px; }
   .match-main { grid-template-columns: 52px 1fr auto; gap: 12px; padding: 17px 14px; }.match-date { padding-right: 12px; }.match-date strong { font-size: 25px; }.match-teams { gap: 8px; flex-wrap: wrap; }.team { gap: 5px; }.team-crest { width: 29px; height: 29px; font-size: 12px; }.team strong { font-size: 9px; }.team small { font-size: 7px; }.versus { font-size: 7px; }.match-venue { display: none; }.match-main .button { grid-column: 2 / 4; justify-self: stretch; padding: 11px 12px; }.match-footer { gap: 5px; padding: 8px 11px; flex-wrap: wrap; }.chip { padding: 5px 7px; font-size: 7px; }.bonus-note { font-size: 7px; }.upcoming-strip { flex-wrap: wrap; }.upcoming-label { width: 100%; padding: 12px 0 4px; }.mini-match { width: 50%; flex: 1 1 50%; padding: 12px 4px; border-left: 0; }.mini-match + .mini-match { border-left: 1px solid #e9ece7; padding-left: 10px; }.mini-teams { font-size: 8px; }
   .seat-section { padding: 55px 0; }.seat-heading { display: block; }.view-toggle { width: max-content; margin-top: 17px; }.seat-toolbar { display: block; }.vibe-filters { gap: 5px; }.filter-chip { padding: 7px 9px; font-size: 8px; }.map-key { margin-top: 13px; }.booking-layout { grid-template-columns: 1fr; gap: 12px; }.stadium-map { height: 300px; grid-template-columns: 1fr 1.35fr 1fr; padding: 20px 14px; gap: 6px; }.sector-name { font-size: 7px; }.sector-meta { font-size: 7px; }.sector-west, .sector-east { margin: 10px 0; }.map-card-bottom { padding-left: 12px; padding-right: 12px; }.selection-card { padding: 17px; }.selection-fixture { justify-content: flex-start; }.selection-fixture span:nth-child(2) { margin-right: auto; }.selection-card h3 { margin-top: 11px; }.vibe-callout { align-items: flex-start; padding: 12px; }.vibe-callout small { line-height: 1.5; }.vibe-callout a { display: none; }
   .rewards-section { padding-top: 58px; padding-bottom: 58px; grid-template-columns: 1fr; gap: 24px; }.rewards-copy h2 { font-size: 30px; }.loyalty-card { padding: 21px; }.reward-preview { grid-column: auto; padding: 15px 13px 5px; }.reward-list { grid-template-columns: 1fr; }.reward-item { padding: 11px 0; }.reward-item + .reward-item { border-left: 0; padding-left: 0; }.reward-preview-heading { font-size: 7px; }.reward-item strong { font-size: 9px; }
